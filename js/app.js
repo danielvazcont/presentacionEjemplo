@@ -74,7 +74,6 @@
               <p class="kicker" ${a(0)}>02 · El patrimonio tangible</p>
               <h2 class="title" ${a(1)}>Nuestros desarrollos</h2>
             </div>
-            <p class="pick-hint" ${a(2)}><span class="keys"><i>←</i><i>↑</i><i>↓</i><i>→</i></span> elige un desarrollo · <b>Siguiente</b> para abrirlo</p>
           </div>
           <div class="dev-grid" id="devGrid">
             ${D.developments.map((d, i) => `
@@ -224,7 +223,6 @@
             <p class="kicker" ${a(0)}>Amenidades</p>
             <h2 class="title" ${a(1)}>Amenidades pensadas <em>para cada momento</em></h2>
           </div>
-          <p class="lead small" ${a(2)}>Presiona siguiente para recorrerlas o elige una.</p>
         </div>
         <div class="amen-tiles">
           ${groups.map((g, i) => `
@@ -232,7 +230,7 @@
               <img src="${g.items[0].img}" alt="" loading="lazy">
               <span class="amen-tile__shade"></span>
               <span class="amen-tile__num">0${i + 1}</span>
-              <span class="amen-tile__txt"><small>${g.kicker}</small><b>${g.title}</b><i>${g.items.length} imágenes →</i></span>
+              <span class="amen-tile__txt"><small>${g.kicker}</small><b>${g.title}</b><i>${g.items.length} imágenes</i></span>
             </button>`).join('')}
         </div>
         <ul class="amen-chips">
@@ -319,7 +317,7 @@
           <div class="compare-wrap__head">
             <p class="kicker" ${a(0)}>Histórico</p>
             <h2 class="title" ${a(1)}>Del proyecto <em>a la realidad</em></h2>
-            <p class="lead small" ${a(2)}>Arrastra para comparar el render de 2023 con la vista aérea de septiembre 2026.</p>
+            <p class="lead small" ${a(2)}>Render de 2023 contra la vista aérea de septiembre 2026.</p>
           </div>
           <div class="compare" id="compare" ${a(2, 'zoom')}>
             <img src="assets/brelia/obra-2026-09a.webp" alt="Realidad 2026">
@@ -340,7 +338,6 @@
               <p class="kicker" ${a(0)}>Histórico</p>
               <h2 class="title" ${a(1)}>Registro aéreo de <em>avance</em></h2>
             </div>
-            <p class="lead small" ${a(2)}>Desliza o arrastra · clic para ampliar</p>
           </div>
           <div class="film__strip" data-drag>
             ${B.avance.map((src, i) => `<button class="film__item" data-lb="${i}" ${a(2 + i * 0.4, 'rise')}><img src="${src}" alt="" loading="lazy"><span>${String(i + 1).padStart(2, '0')}</span></button>`).join('')}
@@ -418,7 +415,7 @@
             </div>
           </div>
           <div class="units" id="units"></div>
-          <p class="disclaimer">Clic en una unidad para ver detalle · Precios MXN sujetos a cambio · Fotos ilustrativas del departamento muestra.</p>
+          <p class="disclaimer">Precios MXN sujetos a cambio · Fotos ilustrativas del departamento muestra.</p>
         </div>`,
         onEnter(el) { initInventory(el); },
       },
@@ -430,7 +427,7 @@
             <div>
               <p class="kicker" ${a(0)}>Precios</p>
               <h2 class="title" ${a(1)}>Mapa de <em>valor</em></h2>
-              <p class="lead small" ${a(2)}>Precio vs. superficie de cada unidad disponible. Pasa el cursor o haz clic en un punto.</p>
+              <p class="lead small" ${a(2)}>Precio vs. superficie de cada unidad disponible.</p>
             </div>
             <div class="legend" ${a(3)}>
               <span><i class="b1"></i>1 Rec.</span><span><i class="b2"></i>2 Rec.</span><span><i class="b3"></i>3 Rec.</span>
@@ -596,7 +593,7 @@
     const sl = slides[state.slide];
     const stepTxt = sl.steps ? ` · ${state.step + 1}/${sl.steps}` : '';
     $('#count').innerHTML = sl.picker
-      ? `<b>${where}</b> Elige un desarrollo con las flechas`
+      ? `<b>${where}</b> ${sl.name}`
       : `<b>${where}</b> ${sl.name}${stepTxt}`;
     $('#btnNext span').textContent = sl.picker ? 'Abrir' : 'Siguiente';
 
