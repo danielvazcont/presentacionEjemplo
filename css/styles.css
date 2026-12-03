@@ -738,3 +738,8 @@ body:not([data-view^="brelia"]) .topbar__actions { margin-left: auto; }
   .units { grid-template-columns: repeat(7, 1fr); gap: 14px; }
   .unit__plan.unit__plan--photo { height: clamp(90px, 17vh, 180px) !important; }
 }
+
+/* Amenidades: cada foto del menú izquierdo se puede elegir con clic */
+.amen__gbody li button { color: inherit; font: inherit; text-align: left; padding: 3px 0; transition: color .25s, transform .3s var(--ease); }
+.amen__gbody li button:hover { color: var(--white); transform: translateX(4px); }
+.amen__gbody li:hover::before { width: 22px; }

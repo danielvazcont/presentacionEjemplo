@@ -258,7 +258,7 @@
               <button class="amen__gbtn" data-step-go="${firstOf(gi)}"><span>0${gi + 1}</span>${g.title}</button>
               <div class="amen__gbody"><div>
                 <p>${g.desc}</p>
-                <ol>${g.items.map((it, ii) => `<li data-it="${gi}-${ii}">${it.name}</li>`).join('')}</ol>
+                <ol>${g.items.map((it, ii) => `<li data-it="${gi}-${ii}"><button data-step-go="${firstOf(gi) + ii}">${it.name}</button></li>`).join('')}</ol>
               </div></div>
             </div>`).join('')}
         </nav>
