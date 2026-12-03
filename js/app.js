@@ -20,7 +20,7 @@
   /* ---------- Estructura de navegación ---------- */
   const SECTIONS = [
     { id: 'intro', label: 'Introducción', num: '01', img: 'assets/brelia/r-hero.webp', sub: 'Concepto, ubicación y entorno' },
-    { id: 'amenidades', label: 'Amenidades', num: '02', img: 'assets/brelia/amen-alberca.webp', sub: '17 amenidades en 5 experiencias' },
+    { id: 'amenidades', label: 'Amenidades', num: '02', img: 'assets/brelia/amen-alberca.webp', sub: 'Espacios para vivir, convivir y descansar' },
     // Histórico de obra retirado de la presentación (historicoSlides() sigue en el código por si se requiere)
     { id: 'precios', label: 'Precios', num: '03', img: 'assets/brelia/int-sala.webp', sub: 'Inventario disponible y valor' },
     { id: 'galeria', label: 'Galería', num: '04', img: 'assets/brelia/r-aerea.webp', sub: 'Renders, obra e interiores' },
@@ -121,7 +121,7 @@
           <div class="hub__facts" ${a(3)}>
             <span><b>Desde</b>${fmtM(Math.min(...B.units.map(u => u.price)))}</span>
             <span><b>Disponibles</b>${B.units.length} unidades</span>
-            <span><b>Amenidades</b>${B.amenityList.length}</span>
+            <span><b>Amenidades</b>De primer nivel</span>
           </div>
         </div>
         <nav class="hub__menu">
@@ -171,7 +171,7 @@
             <div class="facts">
               <div class="fact" ${a(3)}><span data-count="3977" data-sep="1">0</span><small>m² de superficie</small></div>
               <div class="fact" ${a(4)}><span data-count="2">0</span><small>Torres residenciales</small></div>
-              <div class="fact" ${a(5)}><span data-count="17">0</span><small>Amenidades</small></div>
+              <div class="fact" ${a(5)}><span>Premium</span><small>Amenidades</small></div>
               <div class="fact" ${a(6)}><span>Mixto</span><small>Residencial + comercial</small></div>
             </div>
             <div class="pillars" ${a(7)}>
@@ -222,7 +222,7 @@
         <div class="amen-over__head">
           <div>
             <p class="kicker" ${a(0)}>Amenidades</p>
-            <h2 class="title" ${a(1)}>Cinco experiencias, <em>diecisiete amenidades</em></h2>
+            <h2 class="title" ${a(1)}>Amenidades pensadas <em>para cada momento</em></h2>
           </div>
           <p class="lead small" ${a(2)}>Presiona siguiente para recorrerlas o elige una.</p>
         </div>

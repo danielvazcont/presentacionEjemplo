@@ -8,7 +8,7 @@ Necesita internet sólo para la tipografía (Inter) y el mapa de Google. Sin con
 ## Cambios contra la versión 1
 - **Intro:** se ve un solo isotipo. Aparece centrado, se desliza y se revela el nombre.
 - **Recorrido lineal:** toda la presentación se recorre sólo con **Siguiente** / **Anterior**. Cada imagen de amenidades cuenta como un paso.
-- **Amenidades:** el menú de las 5 experiencias queda siempre visible a la izquierda. La experiencia actual se expande y marca la imagen que se está viendo. Al terminar una experiencia pasa sola a la siguiente, y al terminar todas pasa a Precios.
+- **Amenidades:** el menú de experiencias queda siempre visible a la izquierda. La experiencia actual se expande y marca la imagen que se está viendo. Al terminar una experiencia pasa sola a la siguiente, y al terminar todas pasa a Precios.
 - **Sin histórico de obra:** se quitó la sección Histórico de Brelia. Se conserva la trayectoria general de Península en el portafolio.
 - **Precios:** se muestran 14 unidades (la lista está en `units` de `js/data.js`). En lugar de planos se ven fotos del departamento muestra.
 - **Menos botones:**
