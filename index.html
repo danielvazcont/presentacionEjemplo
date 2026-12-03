@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Península · Presentación a Inversionistas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="assets/iso-plp-white.png">
+</head>
+<body>
+
+  <!-- ============ INTRO ============ -->
+  <section id="intro" class="intro" aria-label="Inicio">
+    <div class="intro__glow"></div>
+    <div class="intro__logo" role="img" aria-label="Península Lifestyle Properties">
+      <img class="intro__logo-iso" src="assets/iso-intro.png" alt="">
+      <img class="intro__logo-full" src="assets/logo-plp-white.png" alt="">
+    </div>
+    <p class="intro__tag">Arquitectura que trasciende. Patrimonio que trasciende.</p>
+    <button class="intro__enter" id="introEnter">
+      <span>Iniciar presentación</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </button>
+    <p class="intro__hint">Avanza con → o el botón Siguiente</p>
+  </section>
+
+  <!-- ============ APP ============ -->
+  <div id="app" class="app" hidden>
+    <header class="topbar">
+      <button class="topbar__brand" data-go="portfolio" aria-label="Ir al portafolio">
+        <img src="assets/logo-plp-white.png" alt="Península Lifestyle Properties">
+      </button>
+      <nav class="topbar__crumbs" id="crumbs" aria-label="Ruta"></nav>
+      <nav class="topbar__tabs" id="tabs" aria-label="Secciones"></nav>
+    </header>
+
+    <main id="stage" class="stage"></main>
+
+    <footer class="controls" id="controls">
+      <span class="controls__count" id="count"></span>
+      <button class="ctrl" id="btnPrev" aria-label="Anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="ctrl ctrl--next" id="btnNext" aria-label="Siguiente"><span>Siguiente</span><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+      <div class="progress"><span id="progress"></span></div>
+    </footer>
+  </div>
+
+  <!-- ============ MODAL / LIGHTBOX ============ -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__body" id="modalBody" role="dialog" aria-modal="true"></div>
+    <button class="modal__close icon-btn" data-close aria-label="Cerrar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
